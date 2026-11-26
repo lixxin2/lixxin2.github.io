@@ -1,16 +1,14 @@
 # Xinxin Li
 
-![](images/1.jpg)
+<!-- ![](images/1.jpg) -->
 
 [[CV](CV.pdf)] &nbsp; ([Research](#research)) &nbsp; [[News](news.html)] &nbsp; ([Courses](#courses)) &nbsp; [[Activities](activities.html)] &nbsp; [[Projects](projects.html)] &nbsp; [[Publications](publications.html)] &nbsp; [[Codes&Data](codesdata.html)] &nbsp; [[CFP Deadlines](deadlines.html)]
 
-## Short Bio
+<!-- ## Short Bio
 
-**Xinxin Li**, Lecturer, [School of Computer Science and Technology](https://jsjxy.sdut.edu.cn/), [Shandong University of Technology](https://www.sdut.edu.cn).
+**Xinxin Li**
 
-Email: lixinxin {AT} sdut [DOT] edu (DOT) cn, lixxin2 {AT} gmail [DOT] com.
-
-More: [Github](https://github.com/lixxin2).
+More: [Github](https://github.com/lixxin2). -->
 
 ## Research
 
@@ -30,4 +28,4 @@ More: [Github](https://github.com/lixxin2).
 
 ---
 
-Updated: Feb 28, 2026
+Updated: Nov 26, 2026
