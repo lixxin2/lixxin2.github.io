@@ -87,7 +87,8 @@ function getLocalTime(i) {
 | [UbiComp/ISWC 2026](https://www.ubicomp.org/ubicomp-iswc-2026)                  |             | CCF A     | fourth round      | 2026-11-02 19:59:59 UTC+8 (2026-11-01 23:59:59 AoE)<br/><span class="deadline">2026-11-02 19:59:59 UTC+8</span>      | October 11-15, 2026 Shanghai, China                 |                        |
 | [ICDE 2027](https://icde2027.github.io/)                                        | IR,DE       | CCF A     | second round      | 2026-11-12 08:00:00 UTC+8 (2026-11-11 17:00:00 UTC-7)<br/><span class="deadline">2026-11-12 08:00:00 UTC+8</span>    | May 17-21, 2027 Copenhagen, Denmark                 | 25.4%(376/1481 24')    |
 | [WSDM 2027](https://wsdm-conference.org/2027/)                                  | DM          | CCF B     | Short Paper       | 2026-11-18 19:59:59 UTC+8 (2026-11-17 23:59:59 UTC-12)<br/><span class="deadline">2026-11-18 19:59:59 UTC+8</span>   | February 15 - 19, 2027 Cordis, Hong Kong SAR, China |                        |
-
+| [PAKDD 2027](https://www.pakdd2027.org/)                                          | AI          | CCF C     |                   |  Sat Dec 5th 2026 19:59:59 CST (2026-12-04 23:59:59 UTC-12)<br/><span class="deadline">2026-12-04 23:59:59 UTC-12</span>   | June 29-July 2, 2027. Wellington, New Zealand | 25.3%(184/728 26')   |
+| [AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)                                            | AI         | CCF B     |     |   Sat Dec 12th 2026 19:59:59 CST (2026-12-11 23:59:59 UTC-12)     <br/><span class="deadline">2026-12-11 23:59:59 UTC-12</span>  | August 17-22, 2027 Kyoto, Japan                     |                        |
 <script>
 function setDeadline() {
     var elements = document.getElementsByClassName("deadline");
